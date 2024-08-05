@@ -34,6 +34,7 @@ A Shipping Integration for ERPNext with eShipz Platform
 ### Rule-Based Shipment Creation
 Enable Allocation: Ensure Allocation is enabled in eShipz Settings.
 Follow Steps 1 to 5 from Shipment Creation: Follow the initial steps to create a shipment, as outlined above.
+
 6. Create Rule-Based Shipment: Click on the 'Create Rule Based Shipment button. Select the items for each parcel and submit the shipment for creation.
 
 7. Manage Shipment: Use the available buttons to download or print the shipping label, cancel the shipment, track the shipment, and update the shipment status.
